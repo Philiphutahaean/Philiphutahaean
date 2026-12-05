@@ -42,7 +42,7 @@
 <br /><br />
 
 <a href="https://github.com/Philiphutahaean">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Philiphutahaean&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" width="95%" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Philiphutahaean&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=6" alt="GitHub Trophies" />
 </a>
 
 </div>
