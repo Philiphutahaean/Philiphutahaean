@@ -1,58 +1,55 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1120,50:1E40AF,100:06B6D4&height=165&section=header&text=Philip%20Jonathan%20Hutahaean&fontSize=34&fontColor=FFFFFF&fontAlignY=40&desc=Full-Stack%20Web%20Developer%20%E2%80%A2%20IT%20Student%20at%20Indonesia%20Adventist%20University&descAlignY=62&descSize=14&animation=fadeIn" width="100%" alt="Philip Jonathan Hutahaean" />
-</div>
+# Hi, I'm Philip Jonathan Hutahaean 👋
 
-<div align="center">
+**Information Technology Student · Full-Stack Web Developer**  
+*Building dynamic, responsive web applications across frontend & backend*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/philipjonathanhutahaean/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/philipjh_)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Philiphutahaean)
-
-</div>
-
-<br />
-
-> **Character Profile** — *Full-Stack Builder* · **IT @ Indonesia Adventist University**  
-> Fokus merancang antarmuka web yang responsif dan dinamis serta menyusun logika *backend* yang rapi dan mudah dikembangkan.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/philipjonathanhutahaean/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/philipjh_)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Philiphutahaean)
 
 ---
 
-### ⚡ Skill Progress
+### 👨‍💻 Profile
 
-| Domain | Stack | Mastery |
+* 🎓 **Education:** Information Technology student at **Indonesia Adventist University**
+* 💻 **Focus:** Dynamic & responsive web apps from interactive UIs to backend APIs & databases
+* 🤝 **Connect:** Open for web development collaborations, project ideas, and tech discussions
+
+---
+
+### 📊 Progress
+
+| Area | Stack | Level |
 | :--- | :--- | :--- |
-| **Frontend Core** | HTML5 · CSS3 · JavaScript · Tailwind CSS | `▓▓▓▓▓▓▓▓░░` **80%** |
-| **Frontend Frameworks** | React · Next.js | `▓▓▓▓▓▓▓░░░` **75%** |
-| **Backend & Database** | Node.js · Express · MongoDB | `▓▓▓▓▓▓▓░░░` **72%** |
+| **Frontend Core** | HTML5, CSS3, JavaScript, Tailwind CSS | ![80%](https://img.shields.io/badge/80%25-2563EB?style=flat-square) |
+| **React & Next.js** | React, Next.js | ![75%](https://img.shields.io/badge/75%25-0891B2?style=flat-square) |
+| **Backend & Database** | Node.js, Express, MongoDB | ![72%](https://img.shields.io/badge/72%25-16A34A?style=flat-square) |
 
 ---
 
-### 🛠️ Tech Stack & 🔥 Streak
+### 🛠️ Tech Stack
 
-<table>
-  <tr>
-    <td width="52%" valign="top">
-      <p align="center"><strong>Frontend</strong></p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-        <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-        <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      </p>
-      <p align="center"><strong>Backend & Database</strong></p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-        <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
-        <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-      </p>
-    </td>
-    <td width="48%" valign="middle" align="center">
-      <p align="center"><strong>Contribution Streak</strong></p>
-      <a href="https://github.com/Philiphutahaean">
-        <img src="https://streak-stats.demolab.com/?user=Philiphutahaean&theme=tokyonight&hide_border=true" width="100%" alt="GitHub Streak" />
-      </a>
-    </td>
-  </tr>
-</table>
+**Frontend**  
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+
+**Backend & Database**  
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+---
+
+### 🔥 Streak
+
+<div align="center">
+
+<a href="https://github.com/Philiphutahaean">
+  <img src="https://streak-stats.demolab.com/?user=Philiphutahaean&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</a>
+
+</div>
